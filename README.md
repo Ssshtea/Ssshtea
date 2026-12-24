@@ -1,11 +1,6 @@
 # Hi, I'm Srushti 👋
 
-<div align="center">
 
- ![Leon Kennedy GIF](https://media1.tenor.com/m/ATehn_mV0UcAAAAd/leon-kennedy.gif)  
-
-
-</div>
 
 🍃 **About Me**
 
