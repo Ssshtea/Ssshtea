@@ -6,8 +6,7 @@
 
 🎒 CSE student currently studying at VIT Pune  
 🌱 Learning Cloud Development, AI/ML & Backend coding  
-👩‍💻 Working on AI + DBMS projects  
-🌐 Practicing Competitive Programming in C++  
+ 
 
 ---
 
